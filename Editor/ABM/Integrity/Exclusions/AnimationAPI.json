@@ -1,0 +1,12 @@
+﻿[
+    "getSpeed",
+    "setSpeed",
+    "getTime",
+    "setTime",
+    "getLength",
+    "setAutoPlay",
+    "sampleTime",
+    "play",
+    "playQueued",
+    "stop"
+]

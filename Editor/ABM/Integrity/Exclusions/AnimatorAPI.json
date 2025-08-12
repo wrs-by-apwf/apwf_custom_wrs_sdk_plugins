@@ -1,0 +1,10 @@
+﻿[
+    "enable",
+    "setFloat",
+    "setBool",
+    "setInteger",
+    "setTrigger",
+    "resetTrigger",
+    "getCurrentStateIsName",
+    "setApplyRootMotion"
+]
